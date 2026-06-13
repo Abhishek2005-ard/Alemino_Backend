@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Local database
+database.sqlite
+
+# User uploaded CSVs
+uploads/*
+!uploads/.gitkeep
+
+# Local environment variables
+.env
